@@ -45,8 +45,16 @@ This document outlines the reverse engineering process and findings for Neewer l
 2. Launch PacketLogger.app and start logging iPhone Bluetooth packets
 3. Filter by **Packet Type: ATT Send** to focus on relevant traffic
 4. Use the Neewer iOS app to control your light
-5. Monitor the packet stream in PacketLogger to capture command sequences
+5. Monitor the packet stream in PacketLogger to capture command sequences.
 6. Copy the captured command sequences and shared it.
+
+The command sequences should be something looks like these:
+
+```
+Jul 25 01:43:44.423  ATT Send         0x0050  NEEWER-RGB62       Write Command - Handle:0x000D - Value: 7887 0532 372F 0000 9C  
+Jul 25 01:43:44.519  ATT Send         0x0050  NEEWER-RGB62       Write Command - Handle:0x000D - Value: 7887 0532 371A 0000 87  
+Jul 25 01:43:44.622  ATT Send         0x0050  NEEWER-RGB62       Write Command - Handle:0x000D - Value: 7887 0532 3714 0000 81  
+```
 
 **Reference**: [TwoCanoes Bluetooth Packet Capture Guide](https://twocanoes.com/knowledge-base/capture-bluetooth-packet-trace-on-ios/)
 
