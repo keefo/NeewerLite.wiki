@@ -46,6 +46,7 @@ This document outlines the reverse engineering process and findings for Neewer l
 3. Filter by **Packet Type: ATT Send** to focus on relevant traffic
 4. Use the Neewer iOS app to control your light
 5. Monitor the packet stream in PacketLogger to capture command sequences
+6. Copy the captured command sequences and shared it.
 
 **Reference**: [TwoCanoes Bluetooth Packet Capture Guide](https://twocanoes.com/knowledge-base/capture-bluetooth-packet-trace-on-ios/)
 
