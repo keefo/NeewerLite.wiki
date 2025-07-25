@@ -13,6 +13,8 @@ The **command pattern subsystem** lets you describe how commands are built for y
 - Fix or tweak commands without waiting for an app update.
 - See and edit how commands are built, making troubleshooting easier.
 
+Suggest to read [Bluetooth-Device-Control-Background](https://github.com/keefo/NeewerLite/wiki/Bluetooth-Device-Control-Background)
+
 ---
 
 ## What Is a Command Pattern?
