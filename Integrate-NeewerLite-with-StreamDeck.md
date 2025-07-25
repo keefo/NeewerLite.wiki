@@ -23,7 +23,7 @@ chmod +x ~/lite_scan.sh
 ## Add 3 "Open" buttons in StreamDeck
 
 <p>
-<img src="./StreamDeck.png" width="300px" />
+<img src="https://github.com/keefo/NeewerLite/blob/main/Docs/StreamDeck.png" width="300px" />
 </p>
 
 
