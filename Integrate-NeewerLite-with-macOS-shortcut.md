@@ -12,6 +12,6 @@ open "neewerlite://turnOnLight"
 ```
 
 <p>
-<img src="./Docs/shortcuts.png" width="600px" />
+<img src="https://github.com/keefo/NeewerLite/blob/main/Docs/shortcuts.png" width="600px" />
 </p>
 
