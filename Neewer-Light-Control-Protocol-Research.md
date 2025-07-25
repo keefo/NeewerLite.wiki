@@ -37,7 +37,7 @@ This document outlines the reverse engineering process and findings for Neewer l
 
 ### Prerequisites
 1. **Install Neewer iOS App**: Download from the [App Store](https://apps.apple.com/us/app/neewer/id1455948340)
-2. **Enable Bluetooth Logging**: Install [iOSBluetoothLogging.mobileconfig](https://tc-downloads.s3.amazonaws.com/support/iOSBluetoothLogging.mobileconfig) on your iPhone
+2. **Enable Bluetooth Logging**: Install [iOSBluetoothLogging.mobileconfig](https://tc-downloads.s3.amazonaws.com/support/iOSBluetoothLogging.mobileconfig) on your iPhone and enable it.
 3. **Get PacketLogger**: Download PacketLogger.app from Apple Developer Portal or use the [local copy](https://github.com/keefo/NeewerLite/blob/main/Docs/PacketLogger.zip)
 
 ### Setup Process
