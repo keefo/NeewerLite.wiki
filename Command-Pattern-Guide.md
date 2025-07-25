@@ -19,7 +19,7 @@ Suggest to read [Bluetooth-Device-Control-Background](https://github.com/keefo/N
 
 ## What Is a Command Pattern?
 
-A **command pattern** is a recipe that tells the app how to build the data it sends to your light over Bluetooth.  
+A **command pattern** is a recipe that tells the app how to build the ATT command data it sends to your light over Bluetooth.  
 It’s like a template: you fill in the blanks with the values you want (like brightness, color, or power state), and the app turns that into the exact bytes your light expects.
 
 **Example:**  
